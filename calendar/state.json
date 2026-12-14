@@ -5,7 +5,7 @@
    "status": "none"
   },
   "psica": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
    "status": "confirmed",
    "img": null,
    "data": {
@@ -17,22 +17,44 @@
     ],
     "weekly": null,
     "time": null,
-    "venue": "Cidade Velha (11/12, gratuito) e Estádio Olímpico do Pará – Mangueirão (12 e 13/12)",
+    "venue": "Cidade Velha (dia 11, gratuito) e Estádio Mangueirão (dias 12 e 13)",
     "city": "Belém",
     "uf": "PA",
     "price": "paid",
-    "priceText": "Abertura de 11/12 gratuita. Passaportes 12 e 13/12 (lote 2): meia R$ 160, solidário R$ 195, inteira R$ 320.",
+    "priceText": "Abertura gratuita na Cidade Velha (11/12). Passaportes para o Mangueirão (12 e 13/12): meia R$ 160, inteira R$ 320 (lote 2).",
     "url": "https://shotgun.live/pt-br/festivals/festival-psica-2026",
     "d": {
-     "pt": "Festival de música e cultura amazônica em Belém. Abertura gratuita na Cidade Velha em 11/12; shows de 12 e 13/12 no Mangueirão, com passaportes pagos.",
-     "en": "Music and Amazonian culture festival in Belém. Free opening in Cidade Velha on Dec 11; shows on Dec 12 and 13 at Mangueirão, with paid passes.",
-     "es": "Festival de música y cultura amazónica en Belém. Apertura gratuita en Cidade Velha el 11/12; shows el 12 y 13/12 en el Mangueirão, con pases de pago."
+     "pt": "Festival com mais de 40 atrações da música brasileira e amazônica. Abertura gratuita na Cidade Velha e shows no Mangueirão, em Belém.",
+     "en": "Festival with 40+ acts from Brazilian and Amazonian music. Free opening night in Cidade Velha, then shows at Mangueirão stadium in Belém.",
+     "es": "Festival con más de 40 atracciones de la música brasileña y amazónica. Apertura gratuita en Cidade Velha y shows en el estadio Mangueirão, en Belém."
     }
    }
   },
   "planeta-atlantida": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": null,
+   "data": {
+    "occurrences": [
+     {
+      "start": "2027-01-29",
+      "end": "2027-01-30"
+     }
+    ],
+    "weekly": null,
+    "time": null,
+    "venue": "SABA (Sociedade Amigos Balneário Atlântida)",
+    "city": "Xangri-lá",
+    "uf": "RS",
+    "price": "paid",
+    "priceText": "Ingressos à venda no site oficial e em lojas Renner de Porto Alegre; valores variam por setor e dia.",
+    "url": "https://planetaatlantida.com.br/",
+    "d": {
+     "pt": "Maior festival de música do Sul, com Anitta, Luan Santana, Jão e Armandinho entre 26 atrações, em dois dias na sede campestre da SABA.",
+     "en": "Southern Brazil's biggest music festival, with 26 acts including Anitta, Luan Santana, Jão and Armandinho over two days at the SABA grounds.",
+     "es": "El mayor festival de música del sur de Brasil, con 26 atracciones como Anitta, Luan Santana, Jão y Armandinho, en dos días en la sede de SABA."
+    }
+   }
   },
   "coquetel-molotov": {
    "checked": "2026-11-22",
@@ -61,7 +83,7 @@
    }
   },
   "mimo": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
    "status": "none"
   },
   "fenaostra": {
@@ -69,7 +91,7 @@
    "status": "none"
   },
   "festa-pomerana": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
    "status": "confirmed",
    "img": null,
    "data": {
@@ -81,16 +103,16 @@
     ],
     "weekly": null,
     "time": null,
-    "venue": "Pavilhão Municipal de Eventos, Av. 21 de Janeiro, 2.700, Centro",
+    "venue": "Pavilhão Municipal de Eventos",
     "city": "Pomerode",
     "uf": "SC",
     "price": "paid",
-    "priceText": "Ingressos a partir de R$ 25 segundo fontes; moradores de Pomerode entram grátis de segunda a quinta (exceto 20/01); crianças até 11 anos grátis.",
+    "priceText": "Ingressos a partir de R$ 25; entrada gratuita para moradores de Pomerode de segunda a quinta (exceto 20/01), crianças até 11 anos e visitantes com traje típico",
     "url": "https://www.festapomerana.com.br/faq",
     "d": {
-     "pt": "42ª Festa Pomerana, festa de herança alemã em Pomerode (SC), no Pavilhão Municipal de Eventos. Moradores entram grátis de segunda a quinta.",
-     "en": "42nd Pomerana Festival, a German-heritage festival in Pomerode (SC) at the Municipal Events Pavilion. Residents enter free Monday to Thursday.",
-     "es": "42.ª Festa Pomerana, fiesta de herencia alemana en Pomerode (SC), en el Pavilhão Municipal de Eventos. Residentes entran gratis de lunes a jueves."
+     "pt": "42ª Festa Pomerana, com 12 dias de cultura alemã, música, danças, gastronomia e desfiles. Tema: Nossa Pequena Alemanha. Shows da voXXclub em 20, 21 e 22/01.",
+     "en": "42nd Festa Pomerana: 12 days of German culture, music, dances, food and parades. Theme: Nossa Pequena Alemanha. voXXclub plays on Jan 20, 21 and 22.",
+     "es": "42ª Festa Pomerana: 12 días de cultura alemana, música, danzas, gastronomía y desfiles. Tema: Nossa Pequena Alemanha. voXXclub actúa el 20, 21 y 22 de enero."
     }
    }
   },
@@ -123,9 +145,9 @@
    }
   },
   "natal-luz-gramado": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
    "status": "confirmed",
-   "img": "https://www.natalluz.com.br/images/NatalLuzGramado-Backgorund2.png",
+   "img": "https://www.natalluz.com.br/images/NatalLuzGramado-Backgorund2.jpg",
    "data": {
     "occurrences": [
      {
@@ -135,75 +157,75 @@
     ],
     "weekly": null,
     "time": null,
-    "venue": "Expogramado e Palácio dos Festivais (principais espetáculos); Centro de Gramado (atrações gratuitas)",
+    "venue": "Centro de Gramado, Palácio dos Festivais e Expogramado",
     "city": "Gramado",
     "uf": "RS",
-    "price": "paid",
-    "priceText": "Espetáculos pagos (ex.: Grande Desfile a partir de R$ 294 segundo fontes); Parada de Natal e outras atrações são gratuitas.",
-    "url": "https://www.natalluz.com.br/",
+    "price": "unknown",
+    "priceText": "Parte da programação é gratuita (Parada de Natal, Vila de Natal); os espetáculos pagos têm ingresso próprio",
+    "url": "https://www.natalluz.com.br/datas-e-programacao/",
     "d": {
-     "pt": "41º Natal Luz de Gramado (RS), com 88 dias de programação, espetáculos pagos e atrações gratuitas. Vai de 22/10/2026 a 17/01/2027.",
-     "en": "41st Natal Luz in Gramado (RS), 88 days of programming with paid shows and free attractions. Runs Oct 22, 2026 to Jan 17, 2027.",
-     "es": "41.ª edición del Natal Luz en Gramado (RS), 88 días de programación con espectáculos de pago y atracciones gratuitas. Del 22/10/2026 al 17/01/2027."
+     "pt": "41º Natal Luz de Gramado, com 88 dias de programação. Há atrações gratuitas e quatro espetáculos pagos, como o Grande Desfile de Natal e o Nativitaten.",
+     "en": "41st Natal Luz in Gramado, 88 days of programming. It has free attractions and four ticketed shows, including the Grande Desfile de Natal and Nativitaten.",
+     "es": "41º Natal Luz de Gramado, con 88 días de programación. Hay atracciones gratuitas y cuatro espectáculos de pago, como el Grande Desfile de Natal y el Nativitaten."
     }
    }
   },
   "natal-curitiba": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
    "status": "confirmed",
-   "img": "https://portalbrasil.com.br/wp-content/uploads/2026/08/natal-curitiba-2026.webp",
+   "img": "https://www.bemparana.com.br/wp-content/uploads/2025/03/4f1-1.jpg?v=1795354363",
    "data": {
     "occurrences": [
      {
       "start": "2026-11-24",
-      "end": "2027-01-06"
+      "end": "2026-12-23"
      }
     ],
     "weekly": null,
     "time": null,
-    "venue": "Praça Santos Andrade (abertura) e demais pontos do Centro e parques da cidade",
+    "venue": "Centro, Passeio Público, Rua XV de Novembro, Palácio Avenida e parques",
     "city": "Curitiba",
     "uf": "PR",
     "price": "free",
-    "priceText": "Maioria das atrações gratuitas; o Disney Celebra no Parque Barigui tem ingressos pagos.",
-    "url": "https://portalbrasil.com.br/datas-e-atracoes-do-natal-curitiba-2026/",
+    "priceText": "A maioria das atrações é gratuita; alguns concertos e espetáculos são pagos",
+    "url": "https://www.bemparana.com.br/natalemcuritiba/vai-comecar-o-natal-de-curitiba-veja-a-programacao-da-ultima-semana-de-novembro/",
     "d": {
-     "pt": "Natal de Curitiba 2026 (10ª edição), com mais de 150 atrações, quase todas gratuitas. Abertura em 24/11 na Praça Santos Andrade, até 06/01/2027.",
-     "en": "Curitiba's Christmas season, 10th edition, with 150+ attractions, almost all free. Opens Nov 24 at Praça Santos Andrade, through Jan 6, 2027.",
-     "es": "Navidad de Curitiba 2026 (10.ª edición), más de 150 atracciones, casi todas gratuitas. Inicia el 24/11 en la Praça Santos Andrade, hasta el 06/01/2027."
+     "pt": "Natal de Curitiba 2026, com mais de 150 atrações pela cidade. Inclui Palácio Avenida, Passeio Público, Rua XV e Parque Tanguá. Programação até 23/12.",
+     "en": "Curitiba Christmas 2026, with over 150 attractions across the city. Includes Palácio Avenida, Passeio Público, Rua XV and Parque Tanguá. Runs until Dec 23.",
+     "es": "Navidad de Curitiba 2026, con más de 150 atracciones en la ciudad. Incluye Palácio Avenida, Passeio Público, Rua XV y Parque Tanguá. Programación hasta el 23/12."
     }
    }
   },
   "reveillon-copacabana": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
    "status": "confirmed",
-   "img": null,
+   "img": "https://riotur.rio/wp-content/uploads/2026/11/45826795034_727eff1287_k-250x250.jpg",
    "data": {
     "occurrences": [
      {
-      "start": "2026-12-31",
+      "start": "2026-12-26",
       "end": "2026-12-31"
      }
     ],
     "weekly": null,
     "time": "18:00",
-    "venue": "Praia de Copacabana (Palco Rio em frente ao Copacabana Palace; fogos a partir de balsas no mar)",
+    "venue": "Praia de Copacabana (Palco Rio)",
     "city": "Rio de Janeiro",
     "uf": "RJ",
     "price": "free",
-    "priceText": "Queima de fogos pública e gratuita; shows do palco principal a partir das 18h, sem ingresso segundo a fonte.",
-    "url": "https://prefeitura.rio/riotur/reveillon-do-rio-2027-djavan-simone-mendes-xande-de-pilares-e-revelacao-e-pedro-sampaio-comandam-a-festa-no-palco-rio-em-copacabana/",
+    "priceText": "Shows gratuitos na praia",
+    "url": "https://riotur.rio/editorial/rio-reveillon-2027/",
     "d": {
-     "pt": "Réveillon do Rio em Copacabana, 31/12/2026: 12 minutos de queima de fogos à meia-noite, a partir de 19 balsas. Shows no Palco Rio a partir das 18h.",
-     "en": "Rio New Year's Eve at Copacabana, Dec 31, 2026: 12 minutes of fireworks at midnight from 19 barges. Palco Rio shows from 6pm.",
-     "es": "Nochevieja de Río en Copacabana, 31/12/2026: 12 minutos de fuegos a medianoche desde 19 barcazas. Shows en el Palco Rio desde las 18h."
+     "pt": "Rio Réveillon 2027 em Copacabana: shows gratuitos com Djavan, Simone Mendes e Pedro Sampaio. Há fogos e show de drones. O pré-réveillon começa em 26/12.",
+     "en": "Rio New Year's Eve 2027 at Copacabana: free shows with Djavan, Simone Mendes and Pedro Sampaio, plus fireworks and a drone show. Pre-party starts Dec 26.",
+     "es": "Réveillon de Río 2027 en Copacabana: shows gratuitos con Djavan, Simone Mendes y Pedro Sampaio, además de fuegos y show de drones. El pre-réveillon empieza el 26/12."
     }
    }
   },
   "lavagem-bonfim": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
    "status": "confirmed",
-   "img": "https://jornalgrandebahia.com.br/wp-content/uploads/2026/09/Santuario-do-Bonfim-abre-vendas-de-camisas-para-caminhada-de-2027.jpg",
+   "img": "https://midias.correio24horas.com.br/2026/12/10/filhos-de-jorge-e-dj-belle-estao-entre-as-atracoes-3498080.jpg",
    "data": {
     "occurrences": [
      {
@@ -213,44 +235,22 @@
     ],
     "weekly": null,
     "time": null,
-    "venue": "Da Igreja de Nossa Senhora da Conceição da Praia à Basílica do Senhor do Bonfim",
+    "venue": "Cortejo da Igreja da Conceição da Praia à Basílica do Senhor do Bonfim",
     "city": "Salvador",
     "uf": "BA",
-    "price": "free",
-    "priceText": "Cortejo público e gratuito segundo fonte de 2023; a caminhada 'Lavagem de Corpo e Alma' tem camisas à venda entre R$ 60 e R$ 120.",
-    "url": "https://jornalgrandebahia.com.br/2026/09/salvador-santuario-do-bonfim-abre-vendas-de-camisas-para-caminhada-de-2027-renda-apoia-projeto-bom-samaritano/",
+    "price": "unknown",
+    "priceText": null,
+    "url": "https://www.correio24horas.com.br/salvador/mam-recebe-nova-festa-apos-lavagem-do-bonfim-com-atracoes-da-musica-baiana-1226",
     "d": {
-     "pt": "Procissão de baianas da Conceição da Praia até a Basílica do Bonfim, cerca de 8 km. Em 14/01/2027, confirmado por calendário do IFBA e pela Basílica.",
-     "en": "Procession of baianas from Conceição da Praia church to the Bonfim Basilica, about 8 km. Jan 14, 2027, per IFBA calendar and the Basilica.",
-     "es": "Procesión de baianas desde la iglesia de Conceição da Praia hasta la Basílica do Bonfim, unos 8 km. El 14/01/2027, según el calendario del IFBA y la Basílica."
+     "pt": "Lavagem do Bonfim na quinta, 14/01/2027. Cortejo de cerca de 8 km da Conceição da Praia até a Basílica do Bonfim. A programação oficial ainda não saiu.",
+     "en": "Lavagem do Bonfim on Thursday, Jan 14, 2027. An 8 km procession from Conceição da Praia church to the Bonfim Basilica. Official program not yet released.",
+     "es": "Lavagem do Bonfim el jueves 14/01/2027. Cortejo de unos 8 km desde la iglesia de Conceição da Praia hasta la Basílica del Bonfim. Programa oficial aún no publicado."
     }
    }
   },
   "ccxp": {
-   "checked": "2026-11-22",
-   "status": "confirmed",
-   "img": "https://ccxp.com.br/og-image.png",
-   "data": {
-    "occurrences": [
-     {
-      "start": "2026-12-03",
-      "end": "2026-12-06"
-     }
-    ],
-    "weekly": null,
-    "time": null,
-    "venue": "São Paulo Expo (Rodovia dos Imigrantes, km 1,5)",
-    "city": "São Paulo",
-    "uf": "SP",
-    "price": "paid",
-    "priceText": "Ingressos pagos; a partir de R$310 por dia e R$1.120 para 4 dias, com taxa de serviço, segundo o site oficial. Dias esgotados em parte da venda.",
-    "url": "https://ccxp.com.br/",
-    "d": {
-     "pt": "Maior evento de cultura pop do Brasil, de 3 a 6 de dezembro de 2026 no São Paulo Expo, com dia dedicado à Marvel.",
-     "en": "Brazil's biggest pop culture event, December 3-6, 2026 at São Paulo Expo, with a Marvel-dedicated day.",
-     "es": "El mayor evento de cultura pop de Brasil, del 3 al 6 de diciembre de 2026 en São Paulo Expo, con un día dedicado a Marvel."
-    }
-   }
+   "checked": "2026-12-13",
+   "status": "none"
   },
   "festa-flores-joinville": {
    "checked": "2026-11-22",
@@ -502,28 +502,142 @@
    }
   },
   "festival-virada-salvador": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": null,
+   "data": {
+    "occurrences": [
+     {
+      "start": "2026-12-30",
+      "end": "2027-01-03"
+     }
+    ],
+    "weekly": null,
+    "time": "18:00",
+    "venue": "Arena O Canto da Cidade, Boca do Rio",
+    "city": "Salvador",
+    "uf": "BA",
+    "price": "free",
+    "priceText": "Acesso gratuito à área geral; lounge pago a partir de R$ 210",
+    "url": "https://secult.salvador.ba.gov.br/festival-virada-salvador-2027-tera-mais-de-100-horas-de-musica-entre-30-de-dezembro-e-3-de-janeiro-confira-programacao/",
+    "d": {
+     "pt": "11ª edição do Festival Virada Salvador: cinco dias de shows em dois palcos, com Ivete Sangalo e Bell Marques na virada, na Boca do Rio.",
+     "en": "11th Festival Virada Salvador: five days of concerts on two stages, with Ivete Sangalo and Bell Marques on New Year's Eve, at Boca do Rio.",
+     "es": "11ª edición del Festival Virada Salvador: cinco días de shows en dos escenarios, con Ivete Sangalo y Bell Marques en Nochevieja, en Boca do Rio."
+    }
+   }
   },
   "reveillon-fortaleza": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": null,
+   "data": {
+    "occurrences": [
+     {
+      "start": "2026-12-30",
+      "end": "2026-12-31"
+     }
+    ],
+    "weekly": null,
+    "time": null,
+    "venue": "Aterro da Praia de Iracema",
+    "city": "Fortaleza",
+    "uf": "CE",
+    "price": "free",
+    "priceText": "Shows gratuitos",
+    "url": "https://www.opiniaoce.com.br/cultura/2026/12/04/prefeitura-detalha-programacao-do-reveillon-de-fortaleza-2027/",
+    "d": {
+     "pt": "Réveillon de Todos em Fortaleza: shows gratuitos nos dias 30 e 31 de dezembro no Aterro da Praia de Iracema, com Ivete Sangalo, Alok e Luísa Sonza.",
+     "en": "Fortaleza's free New Year's festival on Dec 30–31 at Aterro da Praia de Iracema, featuring Ivete Sangalo, Alok and Luísa Sonza.",
+     "es": "Réveillon de Fortaleza: shows gratuitos el 30 y 31 de diciembre en el Aterro da Praia de Iracema, con Ivete Sangalo, Alok y Luísa Sonza."
+    }
+   }
   },
   "femusc": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": null,
+   "data": {
+    "occurrences": [
+     {
+      "start": "2027-01-10",
+      "end": "2027-01-23"
+     }
+    ],
+    "weekly": null,
+    "time": null,
+    "venue": "Centro Cultural SCAR e outros espaços da cidade",
+    "city": "Jaraguá do Sul",
+    "uf": "SC",
+    "price": "free",
+    "priceText": "Mais de 200 concertos gratuitos",
+    "url": "https://femusc.com.br/femusc-registra-recordes-de-inscricoes-para-22a-edicao/",
+    "d": {
+     "pt": "22º FEMUSC: festival-escola de música erudita com cerca de 400 jovens músicos e mais de 200 concertos gratuitos em Jaraguá do Sul.",
+     "en": "22nd FEMUSC: classical music school-festival with about 400 young musicians and over 200 free concerts in Jaraguá do Sul.",
+     "es": "22º FEMUSC: festival-escuela de música clásica con unos 400 jóvenes músicos y más de 200 conciertos gratuitos en Jaraguá do Sul."
+    }
+   }
   },
   "festa-do-livro-usp": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
    "status": "none"
   },
   "natal-curitiba-palacio-avenida": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": null,
+   "data": {
+    "occurrences": [
+     {
+      "start": "2026-12-11",
+      "end": "2026-12-13"
+     },
+     {
+      "start": "2026-12-18",
+      "end": "2026-12-20"
+     }
+    ],
+    "weekly": null,
+    "time": "20:15",
+    "venue": "Palácio Avenida (calçadão da Rua XV de Novembro)",
+    "city": "Curitiba",
+    "uf": "PR",
+    "price": "free",
+    "priceText": "Gratuito",
+    "url": "https://guia.curitiba.pr.gov.br/evento/natal-bradesco-palacio-avenida-encantares/11860",
+    "d": {
+     "pt": "36ª edição, tema Encantares: coral de 90 crianças e adolescentes nas janelas do Palácio Avenida, às 20h15, em dois fins de semana.",
+     "en": "36th edition, theme Encantares: a choir of 90 children and teens sings from the Palácio Avenida windows at 8:15 pm over two weekends.",
+     "es": "36.ª edición, tema Encantares: coro de 90 niños y adolescentes en las ventanas del Palácio Avenida a las 20:15, en dos fines de semana."
+    }
+   }
   },
   "natal-holambra": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": "https://natalbyexpoflora.com.br/public/imgs/social.jpg?1",
+   "data": {
+    "occurrences": [
+     {
+      "start": "2026-11-14",
+      "end": "2026-12-20"
+     }
+    ],
+    "weekly": null,
+    "time": "16:00",
+    "venue": "Parque da Expoflora",
+    "city": "Holambra",
+    "uf": "SP",
+    "price": "paid",
+    "priceText": "Ingressos antecipados a partir de R$ 54,90; crianças até 5 anos grátis",
+    "url": "https://natalbyexpoflora.com.br/",
+    "d": {
+     "pt": "Natal by Expoflora: luzes, neve artificial, desfiles e danças holandesas aos sábados, domingos e feriado. A prefeitura faz o Natal Mágico gratuito até 20/12.",
+     "en": "Natal by Expoflora: lights, artificial snow, parades and Dutch dances on Saturdays, Sundays and a holiday. The city also hosts a free Natal Mágico until Dec 20.",
+     "es": "Natal by Expoflora: luces, nieve artificial, desfiles y danzas holandesas en sábados, domingos y feriado. La alcaldía ofrece además el Natal Mágico gratuito hasta el 20/12."
+    }
+   }
   },
   "feira-liberdade": {
    "checked": "2026-11-22",
@@ -675,9 +789,9 @@
    }
   },
   "sonho-natal-canela": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
    "status": "confirmed",
-   "img": "https://portaldafolha.com.br/wp-content/uploads/2026/10/image-47.png",
+   "img": "https://canela.net.br/content-wp/uploads/2026/10/39-sonho-de-natal-de-canela-tera-mais-de-300-atracoes.webp",
    "data": {
     "occurrences": [
      {
@@ -687,16 +801,16 @@
     ],
     "weekly": null,
     "time": null,
-    "venue": "Centro de Canela",
+    "venue": "Centro de Canela (Catedral de Pedra, Praça João Corrêa, Aldeia do Sonho)",
     "city": "Canela",
     "uf": "RS",
-    "price": "unknown",
-    "priceText": "Várias atrações gratuitas",
-    "url": "https://portaldafolha.com.br/2026/10/16/natal-de-canela-tera-mais-de-300-apresentacoes-e-novas-atracoes-em-2026/",
+    "price": "free",
+    "priceText": "Atrações gratuitas",
+    "url": "https://canela.net.br/39o-sonho-de-natal-de-canela-tera-mais-de-300-atracoes/",
     "d": {
-     "pt": "39ª edição do Sonho de Natal, com mais de 300 apresentações, desfiles e a descida do Papai Noel, de 30/10/2026 a 10/01/2027.",
-     "en": "39th Sonho de Natal, with 300+ performances, parades and Santa's descent, from Oct 30, 2026 to Jan 10, 2027.",
-     "es": "39.ª edición del Sonho de Natal, con más de 300 presentaciones, desfiles y descenso de Papá Noel, del 30/10/2026 al 10/01/2027."
+     "pt": "39º Sonho de Natal de Canela: decoração, desfile Expresso do Sonho, descidas do Papai Noel e mais de 300 apresentações no centro, até 10 de janeiro.",
+     "en": "39th Sonho de Natal in Canela: Christmas decorations, the Expresso do Sonho parade, Santa descents and 300+ shows downtown, through January 10.",
+     "es": "39º Sonho de Natal de Canela: decoración, desfile Expresso do Sonho, bajadas de Papá Noel y más de 300 presentaciones en el centro, hasta el 10 de enero."
     }
    }
   },
@@ -748,31 +862,326 @@
    }
   },
   "natal-bh-praca-liberdade": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": null,
+   "data": {
+    "occurrences": [
+     {
+      "start": "2026-11-21",
+      "end": "2027-01-06"
+     }
+    ],
+    "weekly": null,
+    "time": "18:45",
+    "venue": "Praça da Liberdade e Palácio da Liberdade",
+    "city": "Belo Horizonte",
+    "uf": "MG",
+    "price": "free",
+    "priceText": "Programação gratuita",
+    "url": "https://agendabh.com.br/destaque/natal-da-mineiridade-na-praca-da-liberdade-ate-23-12/",
+    "d": {
+     "pt": "Natal da Mineiridade: mais de 1,5 milhão de LEDs na praça, atrações e corais no coreto; a Fábrica do Noel funciona até 23/12. Encerra em 6/1.",
+     "en": "Natal da Mineiridade: over 1.5 million LEDs on the square, plus attractions and choirs at the bandstand. Fábrica do Noel runs until Dec 23. Ends Jan 6.",
+     "es": "Natal da Mineiridade: más de 1,5 millón de LED en la plaza, atracciones y coros en el templete; la Fábrica do Noel funciona hasta el 23/12. Termina el 6/1."
+    }
+   }
   },
   "natal-recife": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": "https://www.diariodepernambuco.com.br/_midias/jpg/2026/12/11/600x400/1_design___2026_12_11t105645_725-1010469.jpg?20261211122842?20261211122842",
+   "data": {
+    "occurrences": [
+     {
+      "start": "2026-12-11",
+      "end": "2026-12-31"
+     }
+    ],
+    "weekly": null,
+    "time": null,
+    "venue": "Cais da Alfândega, parques e Marco Zero (Baile do Menino Deus, 23 a 25/12, 20h)",
+    "city": "Recife",
+    "uf": "PE",
+    "price": "free",
+    "priceText": "Acesso gratuito (Baile do Menino Deus)",
+    "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731294-natal-do-recife-2026-tera-apresentacoes-de-pastoris-cavalos-marinhos-e-orquestras.html",
+    "d": {
+     "pt": "Natal Alumiado do Recife: pastoris, bois, cavalos-marinhos e orquestras no Cais da Alfândega e parques. Baile do Menino Deus no Marco Zero de 23 a 25/12.",
+     "en": "Natal Alumiado do Recife: pastoral plays, folk bois and orchestras at Cais da Alfândega and parks. Baile do Menino Deus at Marco Zero, Dec 23-25.",
+     "es": "Natal Alumiado do Recife: pastoriles, bois y orquestas en el Cais da Alfândega y parques. Baile do Menino Deus en el Marco Zero del 23 al 25/12."
+    }
+   }
   },
   "natal-fortaleza": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": "https://www.trendsce.com.br/wp-content/uploads/2026/11/ceara-natal-de-luz-2026-programacao-fortaleza-trends-ce.webp",
+   "data": {
+    "occurrences": [
+     {
+      "start": "2026-11-26",
+      "end": "2026-12-23"
+     }
+    ],
+    "weekly": null,
+    "time": "18:00",
+    "venue": "Praça do Ferreira (sacadas do Hotel Excelsior)",
+    "city": "Fortaleza",
+    "uf": "CE",
+    "price": "free",
+    "priceText": "Programação gratuita",
+    "url": "https://www.trendsce.com.br/2026/11/26/ceara-natal-de-luz-2026-programacao-fortaleza/",
+    "d": {
+     "pt": "30ª edição do Ceará Natal de Luz: Coral da Luz diariamente às 18h na Praça do Ferreira, Casa do Papai Noel, decoração em 21 espaços e caminhão itinerante.",
+     "en": "30th Ceará Natal de Luz: Coral da Luz sings daily at 6 pm in Praça do Ferreira, plus Santa's House, decorations at 21 sites and a touring truck.",
+     "es": "30.ª edición del Ceará Natal de Luz: Coral da Luz a diario a las 18h en la Praça do Ferreira, Casa de Papá Noel, decoración en 21 espacios y camión itinerante."
+    }
+   }
   },
   "natal-salvador": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "none",
+   "why": "source network"
   },
   "natal-manaus": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
    "status": "none"
   },
   "natal-campos-jordao": {
-   "checked": "2026-11-22",
-   "status": "none"
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": "https://www.netcampos.com/imgs/post-netcampos-119-70.webp",
+   "data": {
+    "occurrences": [
+     {
+      "start": "2026-10-30",
+      "end": "2027-01-10"
+     }
+    ],
+    "weekly": null,
+    "time": null,
+    "venue": "Praça do Capivari, Parque Capivari e Campos Hall",
+    "city": "Campos do Jordão",
+    "uf": "SP",
+    "price": "free",
+    "priceText": "Atrações gratuitas",
+    "url": "https://www.netcampos.com/noticias/2026/10/natal-campos-jordao-2026-datas-locais-gratuito.html",
+    "d": {
+     "pt": "Natal dos Sonhos com luzes e decoração desde 30/10. Parque Capivari mantém a decoração até 10/01/2027; espetáculos da Fundação vão até 20/12.",
+     "en": "Christmas lights and decorations since Oct 30. Parque Capivari keeps its decoration until Jan 10, 2027; foundation shows run until Dec 20.",
+     "es": "Navidad con luces y decoración desde el 30/10. El Parque Capivari mantiene la decoración hasta el 10/01/2027; los espectáculos van hasta el 20/12."
+    }
+   }
   },
   "festival-verao-ubatuba": {
-   "checked": "2026-11-22",
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": null,
+   "data": {
+    "occurrences": [
+     {
+      "start": "2026-12-10",
+      "end": "2026-12-13"
+     },
+     {
+      "start": "2026-12-18",
+      "end": "2027-01-10"
+     }
+    ],
+    "weekly": null,
+    "time": "19:00",
+    "venue": "Praça de Eventos, Avenida Iperoig",
+    "city": "Ubatuba",
+    "uf": "SP",
+    "price": "free",
+    "priceText": "Entrada gratuita",
+    "url": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+    "d": {
+     "pt": "Ubafest: festival gastronômico e musical com shows gratuitos diários às 19h e Réveillon com fogos. Não é o Festival de Verão da Prefeitura, sem edição 2027 confirmada.",
+     "en": "Ubafest: food and music festival with free daily shows from 7pm and a New Year's Eve with fireworks. Not the city's Summer Festival, which has no confirmed 2027 edition.",
+     "es": "Ubafest: festival gastronómico y musical con shows gratuitos diarios desde las 19h y Fin de Año con fuegos. No es el Festival de Verano municipal, sin edición 2027 confirmada."
+    }
+   }
+  },
+  "galo-madrugada": {
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": "https://carnaval.recife.br/og?title=Carnaval%20Recife%202027%3A%20datas%206%20a%209%2F02%2C%20Galo%2C%20pr%C3%A9vias%2C%20guias",
+   "data": {
+    "occurrences": [
+     {
+      "start": "2027-02-06",
+      "end": "2027-02-09"
+     }
+    ],
+    "weekly": null,
+    "time": "09:00",
+    "venue": "Centro do Recife (concentração no Forte das Cinco Pontas)",
+    "city": "Recife",
+    "uf": "PE",
+    "price": "free",
+    "priceText": "Desfile gratuito nas ruas",
+    "url": "https://carnaval.recife.br/",
+    "d": {
+     "pt": "Carnaval do Recife de 6 a 9 de fevereiro; o Galo da Madrugada desfila no sábado, 6, das 9h às 18h, com tema sobre o caboclo de lança.",
+     "en": "Recife Carnival runs Feb 6–9; Galo da Madrugada parades Saturday Feb 6, 9am–6pm, themed on the caboclo de lança.",
+     "es": "Carnaval de Recife del 6 al 9 de febrero; el Galo da Madrugada desfila el sábado 6, de 9h a 18h, con el caboclo de lança como tema."
+    }
+   }
+  },
+  "carnaval-salvador": {
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": "https://letsgobahia.com.br/storage/app/uploads/public/6b0/9d6/116/6b09d61166620699222810.jpeg",
+   "data": {
+    "occurrences": [
+     {
+      "start": "2027-02-04",
+      "end": "2027-02-09"
+     }
+    ],
+    "weekly": null,
+    "time": null,
+    "venue": "Circuitos Osmar (Campo Grande), Dodô (Barra-Ondina) e Batatinha (Centro Histórico)",
+    "city": "Salvador",
+    "uf": "BA",
+    "price": "unknown",
+    "priceText": "Pipoca (rua) é gratuita; blocos e camarotes são pagos. Pré-folia em 29/01–03/02 e Arrastão em 10/02.",
+    "url": "https://letsgobahia.com.br/noticia/default/carnaval-2027-salvador-homenageia-tropicalia-e-anuncia-calendario",
+    "d": {
+     "pt": "Carnaval de Salvador 2027 com trios elétricos e blocos, de 4 a 9 de fevereiro. Pré-folia começa em 29/01 e o Arrastão da Quarta-feira de Cinzas é em 10/02.",
+     "en": "Salvador Carnival 2027 with trio elétricos and blocos, Feb 4–9. Pre-Carnival starts Jan 29 and the Ash Wednesday Arrastão is on Feb 10.",
+     "es": "Carnaval de Salvador 2027 con trios eléctricos y blocos, del 4 al 9 de febrero. La pre-fiesta empieza el 29/01 y el Arrastão es el 10/02."
+    }
+   }
+  },
+  "iemanja-salvador": {
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/10/iemanja-festival-rio-vermelho-salvador-2019-photo.jpg",
+   "data": {
+    "occurrences": [
+     {
+      "start": "2027-02-01",
+      "end": "2027-02-02"
+     }
+    ],
+    "weekly": null,
+    "time": null,
+    "venue": "Rio Vermelho (Casa de Iemanjá)",
+    "city": "Salvador",
+    "uf": "BA",
+    "price": "free",
+    "priceText": "Gratuita",
+    "url": "https://www.riotimesonline.com/iemanja-sea-goddess-festival-salvador-2-february-2027-guide-2026/",
+    "d": {
+     "pt": "Festa de Iemanjá no Rio Vermelho em 2 de fevereiro de 2027, com início na véspera. Oferendas à Rainha do Mar, procissão de barcos e festa no bairro. Sem programa oficial ainda.",
+     "en": "Iemanjá festival in Rio Vermelho on Feb 2, 2027, starting the night before. Offerings to the sea goddess, a boat procession and street festivities. Official program not yet out.",
+     "es": "Fiesta de Iemanjá en Rio Vermelho el 2 de febrero de 2027, con inicio la víspera. Ofrendas a la Reina del Mar, procesión de barcos y fiesta en el barrio. Programa oficial aún no publicado."
+    }
+   }
+  },
+  "carnaval-olinda": {
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": "https://cidadeturismo.com.br/img/galeria/festa-importada-38-principal-35e0dabc40ba5bbbbe2e2c89ece878dc1f2d5806a5158b88d18c2551264da278.webp",
+   "data": {
+    "occurrences": [
+     {
+      "start": "2027-02-06",
+      "end": "2027-02-09"
+     }
+    ],
+    "weekly": null,
+    "time": null,
+    "venue": "Sítio Histórico (Alto da Sé e ladeiras)",
+    "city": "Olinda",
+    "uf": "PE",
+    "price": "free",
+    "priceText": "Desfiles de rua gratuitos; festas privadas como a Casa Babylon são pagas",
+    "url": "https://cidadeturismo.com.br/festas/carnaval-de-olinda",
+    "d": {
+     "pt": "Carnaval de Olinda 2027, de sábado a terça (6 a 9/02), com frevo, bonecos gigantes e blocos nas ladeiras do Sítio Histórico. Programação oficial ainda a detalhar.",
+     "en": "Olinda Carnival 2027, Saturday to Tuesday (Feb 6–9), with frevo, giant puppets and blocos on the historic hillsides. Official lineup still to be detailed.",
+     "es": "Carnaval de Olinda 2027, de sábado a martes (6 al 9/02), con frevo, muñecos gigantes y blocos en las laderas históricas. Programación oficial por detallar."
+    }
+   }
+  },
+  "carnaval-rio": {
+   "checked": "2026-12-13",
+   "status": "none"
+  },
+  "carnaval-sp": {
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": null,
+   "data": {
+    "occurrences": [
+     {
+      "start": "2027-01-30",
+      "end": "2027-01-31"
+     },
+     {
+      "start": "2027-02-06",
+      "end": "2027-02-09"
+     },
+     {
+      "start": "2027-02-13",
+      "end": "2027-02-14"
+     }
+    ],
+    "weekly": null,
+    "time": null,
+    "venue": "Blocos em ruas e avenidas de toda a cidade",
+    "city": "São Paulo",
+    "uf": "SP",
+    "price": "free",
+    "priceText": "Desfiles de rua gratuitos",
+    "url": "https://prefeitura.sp.gov.br/w/prefeitura-antecipa-inscri%C3%A7%C3%B5es-para-o-carnaval-de-rua-2027-e-inicia-cadastros-em-1%C2%BA-de-setembro",
+    "d": {
+     "pt": "Carnaval de rua de SP 2027 em três períodos: pré (30–31/01), Carnaval (6–9/02) e pós (13–14/02). Há mais de 700 blocos pré-aprovados; a lista de infantis não foi verificada.",
+     "en": "São Paulo street carnival 2027 in three periods: pre (Jan 30–31), Carnival (Feb 6–9) and post (Feb 13–14). Over 700 blocos pre-approved; children's list not verified.",
+     "es": "Carnaval callejero de SP 2027 en tres periodos: pre (30–31/01), Carnaval (6–9/02) y post (13–14/02). Más de 700 blocos preaprobados; lista infantil no verificada."
+    }
+   }
+  },
+  "carnaval-bh": {
+   "checked": "2026-12-13",
+   "status": "confirmed",
+   "img": "https://midias.em.com.br/_midias/jpg/2026/09/09/7496638-b9652c41a1864cd1bdbbb4303aaa345f-67643902.jpg",
+   "data": {
+    "occurrences": [
+     {
+      "start": "2027-01-23",
+      "end": "2027-02-14"
+     }
+    ],
+    "weekly": null,
+    "time": null,
+    "venue": "Ruas e praças da cidade; desfiles de escolas na Av. dos Andradas",
+    "city": "Belo Horizonte",
+    "uf": "MG",
+    "price": "free",
+    "priceText": "Blocos de rua gratuitos",
+    "url": "https://www.em.com.br/gerais/2026/09/7496638-carnaval-bh-2027-prefeitura-define-datas-oficiais-e-abre-prazo-para-blocos.html",
+    "d": {
+     "pt": "Período oficial do Carnaval de BH 2027 definido pela prefeitura: de 23/01 a 14/02, com terça de folia em 9/02. Desfiles das escolas na Av. dos Andradas em 12–14/02.",
+     "en": "Official Belo Horizonte Carnival 2027 period set by the city: Jan 23 to Feb 14, with Carnival Tuesday on Feb 9. Samba school parades on Av. dos Andradas Feb 12–14.",
+     "es": "Periodo oficial del Carnaval de BH 2027 fijado por la alcaldía: del 23/01 al 14/02, con martes de carnaval el 9/02. Desfiles de escuelas en la Av. dos Andradas 12–14/02."
+    }
+   }
+  },
+  "rec-beat": {
+   "checked": "2026-12-13",
+   "status": "none"
+  },
+  "jazz-guaramiranga": {
+   "checked": "2026-12-13",
+   "status": "none"
+  },
+  "festa-da-uva": {
+   "checked": "2026-12-13",
    "status": "none"
   }
  }
